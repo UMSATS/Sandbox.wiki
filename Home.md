@@ -2,9 +2,9 @@
 ---
 ## **Table of Contents**
 
-  - [1. Introduction](#1-introduction)
-  - [2. Hardware](#2-hardware)
-  - [3. Software](#3-software)
+  [1. Introduction](#1-introduction)
+  [2. Hardware](#2-hardware)
+  [3. Software](#3-software)
 
 
 ## 1. Introduction
