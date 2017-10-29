@@ -1,14 +1,14 @@
 # UMSATS Sandbox Wiki:
 ---
-Table of Contents
-------
+# Table of Contents
+# ------
 
 1. Introduction
 2. Hardware
 3. Software
 
-1. Introduction
-------
+## Introduction
+## ------
 [Website](http://www.freertos.org/FreeRTOS-Plus/BSP_Solutions/Atmel/atmel_studio.html)
 
 [Task Create Link](https://github.com/UMSATS/Sandbox/blob/master/arduino_freertos_example/freertos_test/TimeDelayedTaskCreator.c)
