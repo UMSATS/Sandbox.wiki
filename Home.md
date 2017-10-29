@@ -1,6 +1,6 @@
 # UMSATS Sandbox Wiki:
 ---
-Alt-Table of Contents
+Table of Contents
 ------
 
 [Website](http://www.freertos.org/FreeRTOS-Plus/BSP_Solutions/Atmel/atmel_studio.html)
