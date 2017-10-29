@@ -2,17 +2,17 @@
 ---
 ## **Table of Contents**
 
-  * [**Introduction**](#--introduction--)
-  * [**Hardware**](#--hardware--)
-  * [**Software**](#--software--)
+  - [1. Introduction](#1-introduction)
+  - [2. Hardware](#2-hardware)
+  - [3. Software](#3-software)
 
 
-## **Introduction**
+## 1. Introduction
 
 [Website](http://www.freertos.org/FreeRTOS-Plus/BSP_Solutions/Atmel/atmel_studio.html)
 
-## **Hardware**
+## 2. Hardware
 
-## **Software**
+## 3. Software
 
 [Task Create Link](https://github.com/UMSATS/Sandbox/blob/master/arduino_freertos_example/freertos_test/TimeDelayedTaskCreator.c)
