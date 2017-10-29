@@ -2,9 +2,6 @@
 ---
 ## **Table of Contents**
 
-1. Introduction
-2. Hardware
-3. Software
   * [**Introduction**](#--introduction--)
   * [**Hardware**](#--hardware--)
   * [**Software**](#--software--)
