@@ -13,17 +13,6 @@
 
 ## **Hardware**
 
-
-
-
-
-
-
-
-
-
-
-
 ## **Software**
 
 [Task Create Link](https://github.com/UMSATS/Sandbox/blob/master/arduino_freertos_example/freertos_test/TimeDelayedTaskCreator.c)
