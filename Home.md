@@ -1,12 +1,12 @@
 # UMSATS Sandbox Wiki:
 ---
-## Table of Contents
+## **Table of Contents**
 
 1. Introduction
 2. Hardware
 3. Software
 
-## Introduction
+## **Introduction**
 
 [Website](http://www.freertos.org/FreeRTOS-Plus/BSP_Solutions/Atmel/atmel_studio.html)
 
