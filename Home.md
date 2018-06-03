@@ -16,6 +16,7 @@
 - [Connecting Atmel-ICE to Arduino Due](https://github.com/UMSATS/Sandbox/wiki/Connecting-Atmel-ICE-to-Arduino-Due)
 - [Programming Arduino Due with USB](https://drive.google.com/drive/u/1/folders/0Bz3LfO7IcXDgZm1hQ2J1SklDTEE)
 - [Connecting CAN Transceiver to Arduino Due](https://github.com/UMSATS/Sandbox/wiki/Connecting-CAN-Transceiver-to-Arduino-Due)
+- [Connecting to Subsystems Development board](https://github.com/UMSATS/Sandbox/wiki/Connecting-to-Subsystems-Development-Board-with-Atmel-ICE)
 ## 3. Software
 
 [Task Create Link](https://github.com/UMSATS/Sandbox/blob/master/arduino_freertos_example/freertos_test/TimeDelayedTaskCreator.c)
