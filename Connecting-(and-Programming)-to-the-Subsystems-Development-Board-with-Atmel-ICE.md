@@ -17,10 +17,10 @@ To test whether you have connected correctly open up Device Programmer in Atmel 
 Use the methods mentioned above to connect to the board using the Atmel ICE.
 
 To program the board's flash memory:
-1. Open Tools->Device Programmer or Ctrl+Shift+P. 
-2. Select Memories and under Flash open the file browser and find the .hex file output from your Atmel Studio project build. 
-3. Make sure "Erase Flash before Programming" and "Verify Flash after Programming" are selected. 
-4. Click "Program" and it should say Programming Flash...OK and Verifying Flash...OK.
+* Open Tools->Device Programmer or Ctrl+Shift+P. 
+* Select Memories and under Flash open the file browser and find the .hex file output from your Atmel Studio project build. 
+* Make sure "Erase Flash before Programming" and "Verify Flash after Programming" are selected. 
+* Click "Program" and it should say Programming Flash...OK and Verifying Flash...OK.
 ![image](https://user-images.githubusercontent.com/24502666/41186463-39c983d4-6b54-11e8-9020-8bcc5e002ab1.png)
 
 
