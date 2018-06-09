@@ -13,5 +13,10 @@ To test whether you have connected correctly open up Device Programmer in Atmel 
 * In JTAG clock replace the default value with 2 MHz and click 'Set' at the bottom.
 * Finally under JTAG ID click 'Read'. This should produce a hexadecimal ID and a voltage reading of 3.3V.
 
+# Programming the board
+The methods described above will allow code to be run while the Atmel ICE is connected but will not save code on the board after it restarts.
+
+To save code on the board's flash memory open Tools->Device Programmer or Ctrl+Shift+P. Make sure the board is connected like in the instructions above. Then select Memories and under Flash open the file browser and find the .hex file output from your Atmel Studio project build. Make sure erase before programming and verify flash after programming are selected. Click program and it should say Programming Flash...OK and Verifying Flash...OK.
+
 
 
